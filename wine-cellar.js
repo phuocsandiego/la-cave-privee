@@ -1,0 +1,53 @@
+const WINES = [
+  {
+    "id": 132,
+    "winery": "Kirkland Signature",
+    "description": "Malbec",
+    "vintage": 2024,
+    "region": "Mendoza",
+    "regionNorm": "Argentina",
+    "color": "red",
+    "varietal": "Malbec",
+    "quantity": 1,
+    "agingCategory": "Drink Now",
+    "drinkStart": 2026,
+    "drinkEnd": 2031,
+    "flavorTags": [],
+    "foodPairings": [],
+    "openLog": []
+  },
+  {
+    "id": 133,
+    "winery": "Kirkland Signature",
+    "description": "Oakville Signature Series Cabernet Sauvignon",
+    "vintage": 2023,
+    "region": "Napa Valley",
+    "regionNorm": "California",
+    "color": "red",
+    "varietal": "Cabernet Sauvignon",
+    "quantity": 1,
+    "agingCategory": "Drink Now",
+    "drinkStart": 2026,
+    "drinkEnd": 2031,
+    "flavorTags": [],
+    "foodPairings": [],
+    "openLog": []
+  },
+  {
+    "id": 134,
+    "winery": "Daou",
+    "description": "Pessimist",
+    "vintage": 2022,
+    "region": "Paso Robles",
+    "regionNorm": "California",
+    "color": "red",
+    "varietal": "Red Blend",
+    "quantity": 1,
+    "agingCategory": "Drink Now",
+    "drinkStart": 2026,
+    "drinkEnd": 2031,
+    "flavorTags": [],
+    "foodPairings": [],
+    "openLog": []
+  }
+];
